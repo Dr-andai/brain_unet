@@ -28,3 +28,10 @@ Class 2: White Matter
 - Run uv run scripts/03_generate_kmeans_masks.py
 Train a U-Net on the images and K-means masks:
 - uv run scripts/04_train_unet.py
+
+
+Docker
+- docker-compose up --build
+- docker compose up -d
+- docker compose exec dev bash
+-

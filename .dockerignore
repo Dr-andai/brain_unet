@@ -1,0 +1,15 @@
+node_modules
+data
+models
+*.nii
+*.zip
+*.png
+*.jpg
+*.pt
+*.pth
+*.npz
+*.npy
+__pycache__
+.env
+.vscode
+.DS_Store
